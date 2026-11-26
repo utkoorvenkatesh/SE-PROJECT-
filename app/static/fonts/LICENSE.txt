@@ -1,0 +1,2 @@
+Plus Jakarta Sans (Tokotype) and Geist Mono (Vercel) are licensed under the SIL Open Font License 1.1.
+Files are the latin subsets served by Google Fonts, bundled so FinCycle runs offline.

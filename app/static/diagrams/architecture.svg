@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" role="img" aria-label="FinCycle architecture diagram" style="max-width:100%;height:auto;font-family:'Plus Jakarta Sans',system-ui,sans-serif">
+<defs><marker id="arr-architecture" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--mu)"/></marker></defs>
+<rect width="820" height="320" rx="14" style="fill:none"/>
+<rect x="20" y="128" width="140" height="64" rx="12" style="fill:var(--sf);stroke:var(--bd);stroke-width:1.2"/>
+<text x="90.0" y="157.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">Browser UI</text>
+<text x="90.0" y="174.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">vanilla HTML/CSS/JS</text>
+<rect x="200" y="128" width="140" height="64" rx="12" style="fill:var(--sf);stroke:var(--bd);stroke-width:1.2"/>
+<text x="270.0" y="157.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">FastAPI</text>
+<text x="270.0" y="174.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">app/main.py</text>
+<rect x="380" y="30" width="200" height="262" rx="16" style="fill:none;stroke:var(--bd);stroke-dasharray:6 5"/>
+<text x="480" y="52" text-anchor="middle" style="font-size:11px;font-weight:400;fill:var(--mu)">3 agents (background task)</text>
+<rect x="400" y="66" width="160" height="54" rx="12" style="fill:var(--sf);stroke:var(--bd);stroke-width:1.2"/>
+<text x="480.0" y="90.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">Analyst</text>
+<text x="480.0" y="107.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">questions, retrieval, drafts</text>
+<rect x="400" y="146" width="160" height="54" rx="12" style="fill:var(--sf);stroke:var(--bd);stroke-width:1.2"/>
+<text x="480.0" y="170.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">Auditor</text>
+<text x="480.0" y="187.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">controls, risks, traceability</text>
+<rect x="400" y="226" width="160" height="54" rx="12" style="fill:var(--sf);stroke:var(--hi);stroke-width:2"/>
+<text x="480.0" y="250.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">Planner</text>
+<text x="480.0" y="267.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">ranks 9 SDLC models</text>
+<rect x="630" y="30" width="170" height="64" rx="12" style="fill:var(--sf);stroke:var(--bd);stroke-width:1.2"/>
+<text x="715.0" y="59.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">Groq LLM chain</text>
+<text x="715.0" y="76.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">120b &gt; 20b &gt; evidence</text>
+<rect x="630" y="128" width="170" height="64" rx="12" style="fill:var(--sf);stroke:var(--bd);stroke-width:1.2"/>
+<text x="715.0" y="157.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">ChromaDB</text>
+<text x="715.0" y="174.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">16-source KB, local embeddings</text>
+<rect x="630" y="226" width="170" height="64" rx="12" style="fill:var(--sf);stroke:var(--bd);stroke-width:1.2"/>
+<text x="715.0" y="255.0" text-anchor="middle" style="font-size:13px;font-weight:600;fill:var(--tx)">data/ JSON</text>
+<text x="715.0" y="272.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">projects and results</text>
+<line x1="160" y1="160" x2="200" y2="160" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<text x="180.0" y="154.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">HTTP</text>
+<line x1="340" y1="160" x2="380" y2="160" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<text x="360.0" y="154.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">start</text>
+<line x1="480" y1="120" x2="480" y2="146" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<line x1="480" y1="200" x2="480" y2="226" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<line x1="560" y1="84" x2="630" y2="62" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<text x="595.0" y="67.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">prompts</text>
+<line x1="560" y1="104" x2="630" y2="152" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<text x="595.0" y="142.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">retrieve</text>
+<line x1="560" y1="238" x2="630" y2="80" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<line x1="560" y1="262" x2="630" y2="258" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<text x="595.0" y="254.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">save</text>
+<line x1="200" y1="186" x2="160" y2="186" marker-end="url(#arr-architecture)" style="stroke:var(--mu);stroke-width:1.3;"/>
+<text x="180.0" y="200.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:var(--mu)">poll status</text>
+</svg>

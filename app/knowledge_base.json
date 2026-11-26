@@ -1,0 +1,306 @@
+[
+ {
+  "id": "KB-RBI-KYC-2024",
+  "name": "Approved RBI knowledge — KYC Directions",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2016-02-25",
+  "version": "Updated 2024-11-06",
+  "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+  "text": "Approved reference summary: Reserve Bank of India Know Your Customer (KYC) Directions, 2016, updated 6 November 2024. For applicable regulated entities, assess customer due diligence, identity verification, KYC record handling, Central KYC Records Registry obligations where applicable, and review or audit evidence. Confirm regulated-entity scope, product applicability, retention obligations, and the current direction with authorised compliance or legal reviewers before baselining requirements.",
+  "scope": "RBI",
+  "terms": [
+   "kyc",
+   "identity",
+   "customer due diligence",
+   "onboarding",
+   "verification",
+   "borrower"
+  ]
+ },
+ {
+  "id": "KB-RBI-ITG-2023",
+  "name": "Approved RBI knowledge — IT Governance Directions",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2024-04-01",
+  "version": "Directions issued 2023-11-07",
+  "source_url": "https://systemhealth.rbi.org.in/Scripts/BS_ViewMasDirections.aspx_id%3D12562%283%29.html",
+  "text": "Approved reference summary: RBI Information Technology Governance, Risk, Controls and Assurance Practices Directions, 2023, effective 1 April 2024. For applicable regulated entities, analyse IT governance, risk management, assurance, access controls, audit evidence, incident management, business continuity and disaster recovery. Confirm the entity's scope and materiality classification with authorised compliance and security owners.",
+  "scope": "RBI",
+  "terms": [
+   "governance",
+   "access",
+   "audit",
+   "incident",
+   "continuity",
+   "change management",
+   "risk"
+  ]
+ },
+ {
+  "id": "KB-RBI-DPSC-2021",
+  "name": "Approved RBI knowledge — Digital Payment Security Controls",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2021-02-18",
+  "version": "Master Direction 2021",
+  "source_url": "https://systemhealth.rbi.org.in/Scripts/BS_ViewMasDirections.aspx_id%3D12032%283%29.html",
+  "text": "Approved reference summary: RBI Master Direction on Digital Payment Security Controls, 2021. For payment workflows, assess strong authentication, fraud-risk management, secure application lifecycle, transaction reconciliation, logging, incident handling and relevant security testing. Confirm whether this direction or a more specific RBI direction applies to the regulated entity, payment channel, and third parties.",
+  "scope": "RBI",
+  "terms": [
+   "payment",
+   "transaction",
+   "authentication",
+   "mfa",
+   "fraud",
+   "reconciliation",
+   "upi"
+  ]
+ },
+ {
+  "id": "KB-RBI-OUTSOURCING-IT-2023",
+  "name": "Approved RBI knowledge — Outsourcing of Information Technology Services Directions",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2023-10-01",
+  "version": "Directions dated 2023-04-10 (RBI/2023-24/102)",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+  "text": "These directions cover material outsourcing of IT services by regulated entities, including infrastructure management, data centre and cloud services, and managed security. For requirements engineering, treat them as obligations to assess rather than a feature list. Examine whether each provider undergoes a risk-based due diligence covering financial, operational, legal and reputational factors; whether contracts give the entity audit and access rights; whether documented exit strategies and transition plans exist; and whether controls govern sub-outsourcing and cross-border arrangements. Ongoing monitoring of service levels and incident notification from providers should also be designed in. Evidence to capture includes a board-approved outsourcing policy, risk assessments, periodic audit reports and provider incident records. Confirm applicability with authorised compliance reviewers.",
+  "scope": "RBI",
+  "terms": [
+   "outsourc",
+   "vendor",
+   "third party",
+   "third-party",
+   "cloud",
+   "provider",
+   "bureau"
+  ]
+ },
+ {
+  "id": "KB-RBI-DIGLEND-2025",
+  "name": "Approved RBI knowledge — Digital Lending Directions",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2025-05-08",
+  "version": "Directions dated 2025-05-08 (RBI/2025-26/36)",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12848",
+  "text": "These directions govern digital lending run by banks, NBFCs and other regulated entities, including arrangements that use lending service providers and partner models. For requirements engineering, the relevant obligations concern borrower-facing disclosure, consent and data handling, and accountability for outsourced functions. Assess whether the system presents loan terms and pricing clearly before acceptance, records explicit borrower consent for data collection and sharing, limits data access to what the purpose requires, and routes complaints through a grievance mechanism with defined timelines. Reporting to credit information bureaus and oversight of lending service providers should also be designed in. Evidence should include disclosure records, consent logs, grievance reports and audit trails. Confirm applicability with authorised compliance reviewers.",
+  "scope": "RBI",
+  "terms": [
+   "loan",
+   "lending",
+   "borrower",
+   "credit",
+   "disbursal",
+   "grievance",
+   "consent"
+  ]
+ },
+ {
+  "id": "KB-RBI-FRAUD-2024",
+  "name": "Approved RBI knowledge — Fraud Risk Management Master Directions",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2024-07-15",
+  "version": "Master Directions 2024 (RBI/DOS/2024-25/118); check for later 2026 directions before use",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12702",
+  "text": "These directions set how commercial banks and select financial institutions should govern and manage fraud risk. For requirements engineering, examine whether a board-approved fraud risk policy defines roles for the board, its committees and senior management, and whether it is reviewed on a fixed cycle. Assess whether the system supports early warning signal monitoring and red-flagging of accounts, timely classification and reporting of frauds to the regulator and law enforcement agencies, and root-cause analysis that feeds back into controls. Data analytics capability, escalation workflows and retained audit trails for investigations should also be considered. Evidence should include policy documents, early warning alert logs, reporting returns and internal audit findings. Confirm applicability with authorised compliance reviewers.",
+  "scope": "RBI",
+  "terms": [
+   "fraud",
+   "early warning",
+   "red flag",
+   "alert",
+   "investigation"
+  ]
+ },
+ {
+  "id": "KB-MEITY-DPDP-2023",
+  "name": "Approved MeitY knowledge — Digital Personal Data Protection Act",
+  "authority": "Ministry of Electronics and Information Technology (Government of India)",
+  "jurisdiction": "India",
+  "effective_date": "2023-08-11",
+  "version": "Act No. 22 of 2023 (assented 11 August 2023; commencement of provisions notified separately)",
+  "source_url": "https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf",
+  "text": "The Digital Personal Data Protection Act governs processing of digital personal data in India and sets duties for data fiduciaries and rights for data principals. For requirements engineering, assess whether each processing purpose rests on a lawful basis such as valid consent or a listed legitimate use, whether notices and consent records are captured and can be withdrawn, and whether purpose limitation and data minimisation are built into features. Breach handling needs designed-in detection, logging and notification to the Board and affected individuals. Significant data fiduciaries carry extra duties, such as appointing a Data Protection Officer and undertaking periodic audits or assessments. Evidence should include consent logs, retention schedules, breach response records and processor contracts. Confirm applicability with authorised compliance reviewers.",
+  "scope": "all",
+  "terms": [
+   "personal data",
+   "consent",
+   "privacy",
+   "retention",
+   "breach",
+   "data principal"
+  ]
+ },
+ {
+  "id": "KB-SEBI-CSCRF-2024",
+  "name": "Approved SEBI knowledge — Cybersecurity and Cyber Resilience Framework",
+  "authority": "Securities and Exchange Board of India",
+  "jurisdiction": "India",
+  "effective_date": "2024-08-20",
+  "version": "Circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113, later clarified by 2024-184, 2025-45, 2025-60, 2025-96",
+  "source_url": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+  "text": "This circular sets a cybersecurity and cyber resilience framework for SEBI regulated entities, with requirements scaled by entity category. For requirements engineering, assess governance elements such as a designated CISO and board oversight, asset inventory and classification, access control and strong authentication, and endpoint and network protection. Secure application lifecycle practices, vulnerability assessment and penetration testing, and security monitoring through a SOC where the category requires it should be designed in. Incident detection, reporting to the regulator within prescribed windows and tested recovery are central. Evidence includes VAPT reports, audit reports from empanelled auditors, incident logs and drill records. Confirm applicability with authorised compliance reviewers.",
+  "scope": "SEBI",
+  "terms": [
+   "securities",
+   "trading",
+   "broker",
+   "soc",
+   "vapt",
+   "cyber"
+  ]
+ },
+ {
+  "id": "KB-IRDAI-CYBER-2023",
+  "name": "Approved IRDAI knowledge — Information and Cyber Security Guidelines",
+  "authority": "Insurance Regulatory and Development Authority of India",
+  "jurisdiction": "India",
+  "effective_date": "2023-04-24",
+  "version": "Guidelines 2023 (circular dated 2023-04-24); later amendments exist, check current text",
+  "source_url": "https://irdai.gov.in/documents/37343/366029/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A4%B0+%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A5%87%E0%A4%B6+2023+_+IRDAI+Information+and+Cyber+Security+Guidelines%2C+2023.pdf",
+  "text": "These guidelines set information and cyber security expectations for insurers and intermediaries, and reference a recognised control framework. For requirements engineering, assess a board-approved security policy, a designated chief information security officer with defined reporting lines, and asset and data classification. Identity and access control with strong authentication and audit trails, secure configuration and change management, and regular vulnerability assessment and penetration testing should be designed in. Incident management should cover detection, timely reporting to the regulator and root-cause analysis. Third-party and cloud controls, business continuity testing and security awareness also apply. Evidence includes policy approvals, audit trails, VAPT and remediation records and incident logs. Confirm applicability with authorised compliance reviewers.",
+  "scope": "IRDAI",
+  "terms": [
+   "insur",
+   "policyholder",
+   "claim",
+   "ciso",
+   "vapt"
+  ]
+ },
+ {
+  "id": "KB-NIST-SSDF-2022",
+  "name": "Approved NIST knowledge — Secure Software Development Framework (SP 800-218)",
+  "authority": "National Institute of Standards and Technology (US)",
+  "jurisdiction": "United States (international reference guidance)",
+  "effective_date": "2022-02-03",
+  "version": "NIST SP 800-218 Version 1.1",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf",
+  "text": "NIST SP 800-218 describes high-level secure software development practices grouped into four areas: preparing the organisation, protecting software, producing well-secured software, and responding to vulnerabilities. For requirements engineering, these practices imply that security requirements are defined and traced, threats are modelled during design, and coding standards are applied. Dependency and supply-chain review, automated testing and code review before release, and a process for receiving and responding to vulnerability reports should also be planned. Evidence to capture includes security requirement records, threat models, review and test results, component inventories and vulnerability response logs. It is voluntary guidance rather than binding law, so the team should map its practices to the project's own requirements. Confirm applicability with authorised compliance reviewers.",
+  "scope": "all",
+  "terms": [
+   "secure development",
+   "threat model",
+   "code review",
+   "dependency",
+   "vulnerability",
+   "testing"
+  ]
+ },
+ {
+  "id": "KB-RBI-BCP-AIFI-2026",
+  "name": "Approved RBI knowledge — Cybersecurity, Technology Risk, Resilience and Assurance Framework for AIFIs (BCP/DR) (AIFIs only)",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India (All India Financial Institutions)",
+  "effective_date": "2026-07-31",
+  "version": "Directions 2026 (RBI/DoS/2026-27/456); applies to AIFIs, not commercial banks",
+  "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13597",
+  "text": "These directions set cybersecurity, technology risk and resilience expectations for All India Financial Institutions, including business continuity and disaster recovery planning. For requirements engineering, assess whether recovery objectives such as recovery time and recovery point are defined for critical systems, and whether a disaster recovery site or alternate arrangement is maintained and tested. The business continuity and disaster recovery management should be reviewed at least annually for adequacy and effectiveness. Drills should cover realistic scenarios, with results feeding remediation. Incident response, backup integrity, dependency mapping for outsourced services and board oversight of resilience metrics should also be considered. Evidence includes BCP and DR documents, drill reports, recovery test results and review minutes. Confirm applicability with authorised compliance reviewers.",
+  "scope": "RBI",
+  "terms": [
+   "recovery",
+   "disaster",
+   "backup",
+   "continuity",
+   "rto",
+   "rpo",
+   "availability"
+  ]
+ },
+ {
+  "id": "KB-CERTIN-INCIDENT-2022",
+  "name": "Approved CERT-In knowledge — Directions under Section 70B(6) of the IT Act on Cyber Incident Reporting",
+  "authority": "CERT-In (Indian Computer Emergency Response Team), MeitY",
+  "jurisdiction": "India",
+  "effective_date": "2022-06-27",
+  "version": "No. 20(3)/2022-CERT-In, dated 28 April 2022",
+  "source_url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+  "text": "These directions require service providers, intermediaries, data centres, body corporate and government organisations to report listed cyber incidents to CERT-In within six hours of noticing them or being told of them. For requirements engineering, the system should record when an incident is detected and when it is reported, so the six-hour window can be shown. Clocks should synchronise to approved national time servers. ICT logs must stay enabled, be kept within India for a rolling 180 days, and be provided on request. A named point of contact must be registered with CERT-In. Cloud, VPS, VPN and data centre providers must also keep subscriber registration records for five years. Evidence to capture includes timestamped incident tickets, log retention settings, time-synchronisation configuration and point-of-contact records. Confirm applicability with authorised compliance reviewers.",
+  "scope": "all",
+  "terms": [
+   "incident",
+   "log",
+   "report",
+   "time sync",
+   "cert-in"
+  ]
+ },
+ {
+  "id": "KB-RBI-PAYDATA-2018",
+  "name": "Approved RBI knowledge — Storage of Payment System Data",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2018-04-06",
+  "version": "RBI/2017-18/153 (DPSS.CO.OD No.2785/06.08.005/2017-2018), dated 6 April 2018",
+  "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11244&Mode=0",
+  "text": "This circular requires authorised payment system operators to store the entire data of the payment systems they run only in India. The data includes the full end-to-end transaction details collected or processed for each payment instruction. Only the foreign leg of a transaction may be stored abroad, and only where needed. For requirements engineering, the design should list every store, cache, backup and third-party processor that holds payment data, then confirm each one sits in India. Compliance was due within six months, with a report to the regulator and a board-approved system audit report by a CERT-In empanelled auditor. Evidence to capture includes a data-location map, storage configuration records and audit findings. Verify the circular is still current before relying on it. Confirm applicability with authorised compliance reviewers.",
+  "scope": "RBI",
+  "terms": [
+   "payment data",
+   "storage",
+   "localisation",
+   "data location",
+   "settlement"
+  ]
+ },
+ {
+  "id": "KB-PCISSC-PCIDSS-2024",
+  "name": "Approved PCI SSC knowledge — PCI DSS v4.0.1 (Limited Revision)",
+  "authority": "PCI Security Standards Council",
+  "jurisdiction": "Global (payment card industry)",
+  "effective_date": "2025-03-31",
+  "version": "4.0.1 (limited revision of 4.0)",
+  "source_url": "https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1",
+  "text": "PCI DSS v4.0.1 is a limited revision of v4.0. It fixes formatting and typographical errors and clarifies the intent of some requirements, with no requirements added or deleted. For requirements engineering, first define the cardholder data environment: identify where account data is stored, processed or transmitted, and which systems can affect that data. Then design the controls that the standard expects across network security, secure configuration, access control, logging and testing. The revision adds applicability notes on managing payment page scripts, so the checkout design should include a maintained inventory of browser scripts. Evidence to capture includes scope diagrams, control mapping, script inventories and test results. The effective date for the new v4.0 requirements, 31 March 2025, is unchanged. Confirm applicability with authorised compliance reviewers.",
+  "scope": "all",
+  "terms": [
+   "card",
+   "cardholder",
+   "pan",
+   "tokenis",
+   "checkout",
+   "pci"
+  ]
+ },
+ {
+  "id": "KB-RBI-FREEAI-2025",
+  "name": "Approved RBI knowledge — FREE-AI Framework for Responsible and Ethical AI in the Financial Sector",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2025-08-13",
+  "version": "FREE-AI Committee Report, 13 August 2025",
+  "source_url": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1306",
+  "text": "The FREE-AI committee report sets out seven guiding principles, called Sutras, and 26 recommendations for responsible AI use by regulated entities. As a committee report, its recommendations may not be binding. For requirements engineering, the report expects a board-approved AI policy covering scope, governance roles, lifecycle testing, red-teaming, data governance, risk controls and vendor responsibilities, reviewed at least annually. Design should support explainability, customer recourse, and disclosure that a customer is dealing with an AI system. The assurance pillar calls for visibility of AI systems in use and continuous testing and auditing. An indicative AI incident reporting form is included. Evidence to capture includes an AI system inventory, policy approvals, test and red-team logs, and incident records. Confirm applicability with authorised compliance reviewers.",
+  "scope": "RBI",
+  "terms": [
+   "model",
+   "machine learning",
+   "ai",
+   "scoring",
+   "explainab",
+   "bias"
+  ]
+ },
+ {
+  "id": "KB-RBI-CSF-2016",
+  "name": "Approved RBI knowledge — Cyber Security Framework in Banks",
+  "authority": "Reserve Bank of India",
+  "jurisdiction": "India",
+  "effective_date": "2016-06-02",
+  "version": "RBI/2015-16/418 (DBS.CO/CSITE/BC.11/33.01.001/2015-16), dated 2 June 2016; newer RBI directions may supersede",
+  "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=10435&Mode=0",
+  "text": "The 2016 RBI Cyber Security Framework asks each bank to keep a cyber security policy separate from its general IT policy, so that cyber risks are visible to the board. It expects a Security Operations Centre to monitor threats continuously, a board-approved Cyber Crisis Management Plan, and a minimum baseline control framework. Custodial information held with third-party vendors must keep its confidentiality in transit and at rest. For requirements engineering, design audit trails, monitoring hooks and incident response workflows, and capture evidence such as the approved policy, SOC configuration, crisis plan and board minutes. Newer RBI directions may have superseded this framework, so check the current versions first. Confirm applicability with authorised compliance reviewers.",
+  "scope": "RBI",
+  "terms": [
+   "cyber",
+   "soc",
+   "crisis",
+   "baseline control",
+   "monitoring"
+  ]
+ }
+]

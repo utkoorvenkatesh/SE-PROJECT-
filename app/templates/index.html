@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FinCycle</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/static/styles.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch(e){}</script>
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="#home"><span class="logo"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--on)" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span>FinCycle</a>
+  <nav id="nav"><a href="#home" data-p="home">Home</a><a href="#projects" data-p="projects">Projects</a><a href="#results" data-p="results">Results</a><a href="#about" data-p="about">About</a></nav>
+  <div class="sp"></div>
+  <div class="mini" id="mini" title="Agents: Analyst, Auditor, Planner"></div>
+  <div class="pill" id="pill" title="LLM status"><span class="dot"></span><span class="mono">Checking</span></div>
+  <button class="ic" id="theme" title="Toggle theme" aria-label="Toggle theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 13.5A9 9 0 1 1 10.5 3a7 7 0 0 0 10.5 10.5z"/></svg></button>
+</div></header>
+
+<main>
+<section class="page" id="home">
+  <h1>Pick the right SDLC for a financial system.</h1>
+  <p class="lead">Fill the brief once. The Analyst asks up to three follow-up questions, then three agents retrieve regulation, draft cited requirements and rank nine SDLC models.</p>
+  <div class="grid">
+    <form class="card" id="brief" novalidate>
+      <div class="f"><label for="functionality">Financial functionality</label><input id="functionality" name="functionality" maxlength="200" required minlength="3" placeholder="UPI merchant settlement with same-day payouts"><div class="hint">Max 200 characters</div></div>
+      <div class="f"><label for="objective">Business objective</label><textarea id="objective" name="objective" maxlength="400" required minlength="3" placeholder="Cut merchant settlement from T+1 to same day without raising fraud losses."></textarea><div class="hint">Max 400 characters</div></div>
+      <div class="f"><label for="users">Users and roles</label><input id="users" name="users" maxlength="200" required minlength="3" placeholder="Merchants, ops analysts, compliance officer"></div>
+      <div class="row">
+        <div class="f"><label for="regulatory_scope">Regulatory scope</label><select id="regulatory_scope" name="regulatory_scope"><option value="RBI">RBI (banking, payments)</option><option value="SEBI">SEBI (securities)</option><option value="IRDAI">IRDAI (insurance)</option><option value="Multiple">Multiple regulators</option></select></div>
+        <div class="f"><label for="deadline">Deadline</label><select id="deadline" name="deadline"><option>Under 3 months</option><option selected>3 to 6 months</option><option>6 to 12 months</option><option>Over 12 months</option></select></div>
+        <div class="f"><label for="team_size">Team size</label><select id="team_size" name="team_size"><option>1 to 5</option><option selected>6 to 15</option><option>16 to 40</option><option>40+</option></select></div>
+        <div class="f"><label for="change_frequency">Expected change frequency</label><select id="change_frequency" name="change_frequency"><option>Weekly</option><option selected>Monthly</option><option>Quarterly</option><option>Rarely</option></select></div>
+        <div class="f"><label for="legacy">Legacy integrations</label><select id="legacy" name="legacy"><option>None</option><option selected>Some</option><option value="Heavy">Heavy (core banking)</option></select></div>
+        <div class="f"><label for="data_sensitivity">Data sensitivity</label><select id="data_sensitivity" name="data_sensitivity"><option>Card and bank data</option><option selected>Personal data</option><option>Internal only</option></select></div>
+      </div>
+      <div class="f"><label for="file">Policy document (optional)</label><input type="file" id="file" name="file" accept=".txt,.md,.pdf,.docx"><div class="hint">txt, pdf or docx, up to 2 MB. Card and ID numbers are masked before indexing.</div></div>
+      <button class="btn" id="go" type="submit">Continue to follow-up questions</button>
+      <div class="err" id="formErr" role="alert"></div>
+    </form>
+    <aside>
+      <h2>Template projects</h2>
+      <p class="hint" style="margin:6px 0 14px">Fills the form so you can test in one click.</p>
+      <div id="tpls"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+    </aside>
+  </div>
+</section>
+
+<section class="page" id="ask">
+  <div class="stp" data-n="2"></div>
+  <h1>A few quick questions.</h1>
+  <p class="lead">The Analyst reads your brief and asks only what is missing. Up to three questions, and you can skip.</p>
+  <div class="banner" id="askBanner" role="status"></div>
+  <div class="card" style="max-width:780px">
+    <div class="qa"><div id="askAv"></div><div style="flex:1"><span class="st" id="askSt">Analyst</span> <span class="clock" id="askClock"></span><div class="bubble" id="q" aria-live="polite"></div></div></div>
+    <form id="ansForm" style="margin:22px 0 0 60px">
+      <label for="ans" class="hint" id="qn"></label>
+      <textarea id="ans" maxlength="300" placeholder="Your answer (max 300 characters)"></textarea>
+      <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="btn" type="submit" id="send">Send answer</button><button class="btn g" type="button" id="skipQ">Skip question</button><button class="btn g" type="button" id="skipAll">Skip and analyse</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="page" id="run">
+  <div class="stp" data-n="3"></div>
+  <h1>Agents are working.</h1>
+  <p class="lead">Live status from the server. The result opens when the Planner finishes.</p>
+  <div class="banner warn" id="rateBanner" role="status"></div>
+  <div class="banner" id="noticeBanner" role="status"></div>
+  <div class="banner bad" id="errBanner" role="alert"></div>
+  <div class="banner" id="doneBanner" role="status">All three agents finished. Opening the result. <button class="btn g" id="openNow">Open now</button></div>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px"><span class="clock" id="runClock"></span><span class="clock" id="runElapsed"></span></div>
+    <div class="ags" id="ags"></div>
+  </div>
+</section>
+
+<section class="page" id="results">
+  <div id="resEmpty" class="empty">No result yet. Start from the Home page or open a project.</div>
+  <div id="res" hidden>
+    <div class="reshead"><div class="resmeta"><span class="chip hi">Recommended</span><span class="hint mono" id="resMeta"></span></div>
+      <div class="acts noprint"><button class="btn sm" id="approveSdlc">Approve SDLC</button><button class="btn g" onclick="print()">Export PDF</button><a class="btn g" id="exportJson">Export JSON</a></div></div>
+    <h1 id="resTitle"></h1>
+    <p class="lead" id="resWhy"></p>
+    <div class="grid g2">
+      <div class="card bars"><h2 style="margin-bottom:10px">SDLC ranking</h2><div id="bars"></div><div class="hint">Deterministic scores from your brief and the requirements. The LLM only writes the explanation.</div>
+        <details style="margin-top:16px"><summary>Factor table</summary><table id="factors"></table></details></div>
+      <div class="card"><h2>Requirements</h2><div class="metrics" id="metrics"></div><div id="reqs"></div></div>
+    </div>
+    <div class="card" style="margin-top:36px"><h2>Workflow</h2><div class="phases" id="phases"></div></div>
+  </div>
+</section>
+
+<section class="page" id="projects">
+  <h1>Projects</h1>
+  <p class="lead">Every analysis is saved here. Reset clears answers and results and keeps the brief. Delete removes the project.</p>
+  <div class="card" style="padding:12px 24px" id="plist"></div>
+</section>
+
+<section class="page" id="about">
+  <h1>How FinCycle decides.</h1>
+  <p class="lead">Three agents, one shared evidence base. Nothing is approved without a human.</p>
+  <div class="steps">
+    <div><b>1. Analyst</b><span>Asks follow-up questions, retrieves regulation chunks, drafts cited requirements, flags quality issues.</span></div>
+    <div><b>2. Auditor</b><span>Maps requirements to controls, builds the risk register and the traceability links.</span></div>
+    <div><b>3. Planner</b><span>Scores ten factors from your brief and the requirements, ranks nine SDLC models, builds the gated workflow.</span></div>
+    <div><b>Model chain</b><span id="chain">Groq model A, then model B, then evidence-only mode.</span></div>
+    <div><b>Retrieval</b><span>ChromaDB with local hashed embeddings, filtered by your regulatory scope.</span></div>
+    <div><b>Limits</b><span>Advisory output. Applicability is confirmed by a compliance reviewer.</span></div>
+  </div>
+  <h2 style="margin-top:36px">Architecture</h2>
+  <div class="card diagram" data-svg="architecture"></div>
+  <h2 style="margin-top:36px">Use cases</h2>
+  <div class="card diagram" data-svg="usecase"></div>
+  <h2 style="margin-top:36px">Sequence of one analysis</h2>
+  <div class="card diagram" data-svg="sequence"></div>
+  <h2 style="margin-top:36px">Evidence base</h2>
+  <table class="sources" id="sources"></table>
+</section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

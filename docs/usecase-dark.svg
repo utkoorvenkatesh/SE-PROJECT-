@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" role="img" aria-label="FinCycle usecase diagram" style="max-width:100%;height:auto;font-family:'Plus Jakarta Sans',system-ui,sans-serif">
+<defs><marker id="arr-usecase" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:#a3a39c"/></marker></defs>
+<rect width="820" height="380" rx="14" style="fill:#0d1117"/>
+<rect x="190" y="16" width="440" height="348" rx="18" style="fill:none;stroke:#4a4a4f;stroke-width:1.4"/>
+<text x="410" y="40" text-anchor="middle" style="font-size:13px;font-weight:600;fill:#ececea">FinCycle</text>
+<ellipse cx="310" cy="82" rx="98" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="310" y="86" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Fill brief or use template</text>
+<ellipse cx="310" cy="144" rx="98" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="310" y="148" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Answer follow-up questions</text>
+<ellipse cx="310" cy="206" rx="98" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="310" y="210" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Watch live agent status</text>
+<ellipse cx="310" cy="268" rx="98" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="310" y="272" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Export PDF or JSON</text>
+<ellipse cx="310" cy="330" rx="98" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="310" y="334" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Manage projects (reset, delete)</text>
+<ellipse cx="520" cy="112" rx="92" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="520" y="116" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Review requirements</text>
+<ellipse cx="520" cy="190" rx="92" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="520" y="194" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Approve SDLC</text>
+<ellipse cx="520" cy="290" rx="100" ry="21" style="fill:#1a1a1c;stroke:#4a4a4f;stroke-width:1.2"/>
+<text x="520" y="294" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:#ececea">Generate questions and drafts</text>
+<circle cx="90" cy="140" r="9" style="fill:none;stroke:#ececea;stroke-width:1.5"/><path d="M90 149v26M76 160h28M90 175l-11 16M90 175l11 16" style="fill:none;stroke:#ececea;stroke-width:1.5"/>
+<text x="90" y="208" text-anchor="middle" style="font-size:11.5px;font-weight:500;fill:#ececea">Analyst / user</text>
+<line x1="110" y1="170" x2="212" y2="82" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<line x1="110" y1="170" x2="212" y2="144" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<line x1="110" y1="170" x2="212" y2="206" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<line x1="110" y1="170" x2="212" y2="268" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<line x1="110" y1="170" x2="212" y2="330" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<circle cx="740" cy="100" r="9" style="fill:none;stroke:#ececea;stroke-width:1.5"/><path d="M740 109v26M726 120h28M740 135l-11 16M740 135l11 16" style="fill:none;stroke:#ececea;stroke-width:1.5"/>
+<text x="740" y="168" text-anchor="middle" style="font-size:11.5px;font-weight:500;fill:#ececea">Compliance reviewer</text>
+<line x1="720" y1="130" x2="612" y2="112" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<line x1="720" y1="140" x2="612" y2="190" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<circle cx="740" cy="270" r="9" style="fill:none;stroke:#ececea;stroke-width:1.5"/><path d="M740 279v26M726 290h28M740 305l-11 16M740 305l11 16" style="fill:none;stroke:#ececea;stroke-width:1.5"/>
+<text x="740" y="338" text-anchor="middle" style="font-size:11.5px;font-weight:500;fill:#ececea">Groq LLM</text>
+<line x1="720" y1="298" x2="620" y2="290" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;"/>
+<line x1="408" y1="144" x2="430" y2="276" marker-end="url(#arr-usecase)" style="stroke:#a3a39c;stroke-width:1.3;stroke-dasharray:5 4;"/>
+<text x="419.0" y="210.0" text-anchor="middle" style="font-size:10.5px;font-weight:400;fill:#a3a39c">«include»</text>
+</svg>

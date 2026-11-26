@@ -1,0 +1,47 @@
+[
+ {
+  "title": "Personal loan origination",
+  "tagline": "Credit scoring, KYC, RBI digital lending",
+  "form": {
+   "functionality": "Personal loan origination with automated credit scoring and video KYC",
+   "objective": "Approve eligible salaried borrowers within 10 minutes while meeting RBI digital lending and KYC rules, with every decision explainable to the borrower.",
+   "users": "Borrowers, credit analysts, compliance officer, lending service provider",
+   "regulatory_scope": "RBI",
+   "deadline": "6 to 12 months",
+   "team_size": "6 to 15",
+   "change_frequency": "Quarterly",
+   "legacy": "Heavy",
+   "data_sensitivity": "Personal data"
+  }
+ },
+ {
+  "title": "UPI merchant payments",
+  "tagline": "Same-day settlement, reconciliation, card scope",
+  "form": {
+   "functionality": "UPI merchant payments with same-day settlement and automated reconciliation",
+   "objective": "Settle merchant payouts on the same day and reconcile every UPI transaction, without raising fraud losses or breaching payment-data storage rules.",
+   "users": "Merchants, payment operations analysts, risk manager, settlement bank",
+   "regulatory_scope": "RBI",
+   "deadline": "Under 3 months",
+   "team_size": "16 to 40",
+   "change_frequency": "Weekly",
+   "legacy": "Heavy",
+   "data_sensitivity": "Card and bank data"
+  }
+ },
+ {
+  "title": "Card fraud detection",
+  "tagline": "Real-time scoring, alert triage, audit",
+  "form": {
+   "functionality": "Real-time card fraud detection with machine learning scoring and alert triage",
+   "objective": "Score every card transaction within 300 ms, block likely fraud, and cut false-positive alerts by a third with explainable model decisions.",
+   "users": "Fraud analysts, cardholders, internal audit, model risk team",
+   "regulatory_scope": "RBI",
+   "deadline": "6 to 12 months",
+   "team_size": "6 to 15",
+   "change_frequency": "Monthly",
+   "legacy": "Some",
+   "data_sensitivity": "Card and bank data"
+  }
+ }
+]
